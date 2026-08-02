@@ -1,0 +1,6 @@
+{
+  "name": "Resume Analyzer AI",
+  "description": "Modern AI-powered resume and ATS analyzer for students, developers, and job seekers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
